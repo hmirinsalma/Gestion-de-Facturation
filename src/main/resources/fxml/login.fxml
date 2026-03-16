@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.facturix.facturixapp.controller.LoginController">
+   <center>
+      <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="400.0" styleClass="login-container">
+         <children>
+            <!-- Logo et titre -->
+            <VBox alignment="CENTER" spacing="10.0">
+               <children>
+                  <Label styleClass="login-logo" text="FACTURIX" />
+                  <Label styleClass="login-subtitle" text="Système de Gestion Client &amp; Services" />
+               </children>
+               <VBox.margin>
+                  <Insets bottom="40.0" />
+               </VBox.margin>
+            </VBox>
+            
+            <!-- Formulaire de connexion -->
+            <VBox alignment="CENTER" spacing="20.0" styleClass="login-form">
+               <children>
+                  <VBox spacing="8.0">
+                     <children>
+                        <Label styleClass="login-label" text="Email" />
+                        <TextField fx:id="emailField" promptText="admin@gmail.com" styleClass="login-field" />
+                     </children>
+                  </VBox>
+                  
+                  <VBox spacing="8.0">
+                     <children>
+                        <Label styleClass="login-label" text="Mot de passe" />
+                        <PasswordField fx:id="passwordField" promptText="••••••••" styleClass="login-field" />
+                     </children>
+                  </VBox>
+                  
+                  <Button fx:id="loginButton" mnemonicParsing="false" onAction="#handleLogin" styleClass="login-button" text="Se connecter" />
+                  
+                  <Label fx:id="errorLabel" styleClass="error-message" visible="false" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+               </padding>
+            </VBox>
+            
+            <!-- Info en bas -->
+            <VBox alignment="CENTER" spacing="5.0">
+               <children>
+                  <Label styleClass="login-info" text="Version 1.0" />
+                  <Label styleClass="login-info" text="© 2024 Facturix" />
+               </children>
+               <VBox.margin>
+                  <Insets top="40.0" />
+               </VBox.margin>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+         </padding>
+      </VBox>
+   </center>
+</BorderPane>

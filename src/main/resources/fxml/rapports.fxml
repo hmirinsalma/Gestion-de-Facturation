@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.chart.*?>
+<?import de.jensd.fx.glyphs.fontawesome.*?>
+
+<BorderPane prefHeight="700.0" prefWidth="1200.0" styleClass="root" stylesheets="@../css/style.css"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.facturix.facturixapp.controller.RapportController">
+
+    <top>
+        <VBox styleClass="header-section">
+            <HBox alignment="CENTER_LEFT" spacing="15.0" styleClass="header-box">
+                <FontAwesomeIconView glyphName="BAR_CHART" size="32" styleClass="header-icon"/>
+                <Label text="Rapports et Statistiques" styleClass="header-title">
+                    <font>
+                        <Font name="System Bold" size="20"/>
+                    </font>
+                </Label>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" style="-fx-background-color: transparent;">
+            <VBox spacing="30.0" styleClass="content-section">
+                <padding>
+                    <Insets top="30.0" right="30.0" bottom="30.0" left="30.0"/>
+                </padding>
+
+                <!-- Section Vue d'ensemble moderne -->
+                <VBox spacing="20.0" styleClass="glass-card">
+                    <padding>
+                        <Insets top="25.0" right="25.0" bottom="25.0" left="25.0"/>
+                    </padding>
+                    
+                    <HBox alignment="CENTER_LEFT" spacing="12">
+                        <FontAwesomeIconView glyphName="DASHBOARD" size="28" fill="rgba(102,126,234,0.8)"/>
+                        <Label text="Vue d'ensemble" style="-fx-font-size: 22px; -fx-font-weight: 800; -fx-text-fill: #2d3748;">
+                            <font>
+                                <Font name="System Bold" size="22.0"/>
+                            </font>
+                        </Label>
+                    </HBox>
+
+                    <!-- Cartes de statistiques modernes -->
+                    <HBox spacing="15.0" alignment="CENTER">
+                        <!-- Carte Total Clients -->
+                        <VBox styleClass="glass-card" spacing="8" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <padding>
+                                <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+                            </padding>
+                            <FontAwesomeIconView glyphName="USERS" size="28" fill="rgba(72,187,120,0.8)"/>
+                            <Label fx:id="totalClientsLabel" text="0" style="-fx-font-size: 24px; -fx-font-weight: 900; -fx-text-fill: #2d3748;"/>
+                            <Label text="Total Clients" style="-fx-font-size: 12px; -fx-font-weight: 600; -fx-text-fill: rgba(72,187,120,0.8);"/>
+                        </VBox>
+
+                        <!-- Carte Revenus Totaux -->
+                        <VBox styleClass="glass-card" spacing="8" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <padding>
+                                <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+                            </padding>
+                            <FontAwesomeIconView glyphName="MONEY" size="28" fill="rgba(102,126,234,0.8)"/>
+                            <Label fx:id="totalRevenusLabel" text="0.00 DH" style="-fx-font-size: 24px; -fx-font-weight: 900; -fx-text-fill: #2d3748;"/>
+                            <Label text="Revenus Totaux" style="-fx-font-size: 12px; -fx-font-weight: 600; -fx-text-fill: rgba(102,126,234,0.8);"/>
+                        </VBox>
+
+                        <!-- Carte Commissions Gagnées - MASQUÉE -->
+                        <VBox styleClass="glass-card" spacing="8" alignment="CENTER" HBox.hgrow="ALWAYS" visible="false" managed="false">
+                            <padding>
+                                <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+                            </padding>
+                            <FontAwesomeIconView glyphName="STAR" size="28" fill="rgba(255,193,7,0.8)"/>
+                            <Label fx:id="commissionsGagneesLabel" text="0.00 DH" style="-fx-font-size: 24px; -fx-font-weight: 900; -fx-text-fill: #2d3748;"/>
+                            <Label text="Mes Commissions" style="-fx-font-size: 12px; -fx-font-weight: 600; -fx-text-fill: rgba(255,193,7,0.8);"/>
+                        </VBox>
+
+                        <!-- Carte Abonnements Actifs -->
+                        <VBox styleClass="glass-card" spacing="8" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <padding>
+                                <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+                            </padding>
+                            <FontAwesomeIconView glyphName="MOBILE_PHONE" size="28" fill="rgba(56,178,172,0.8)"/>
+                            <Label fx:id="abonnementsActifsLabel" text="0" style="-fx-font-size: 24px; -fx-font-weight: 900; -fx-text-fill: #2d3748;"/>
+                            <Label text="Abonnements Actifs" style="-fx-font-size: 12px; -fx-font-weight: 600; -fx-text-fill: rgba(56,178,172,0.8);"/>
+                        </VBox>
+
+                        <!-- Carte Revenus Entreprise - MASQUÉE -->
+                        <VBox styleClass="glass-card" spacing="8" alignment="CENTER" HBox.hgrow="ALWAYS" visible="false" managed="false">
+                            <padding>
+                                <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+                            </padding>
+                            <FontAwesomeIconView glyphName="BUILDING" size="28" fill="rgba(220,38,127,0.8)"/>
+                            <Label fx:id="revenusEntrepriseLabel" text="0.00 DH" style="-fx-font-size: 24px; -fx-font-weight: 900; -fx-text-fill: #2d3748;"/>
+                            <Label text="Revenus Entreprise" style="-fx-font-size: 12px; -fx-font-weight: 600; -fx-text-fill: rgba(220,38,127,0.8);"/>
+                        </VBox>
+                    </HBox>
+
+                    <!-- Deuxième ligne de statistiques -->
+                    <HBox spacing="20.0" alignment="CENTER">
+                        <!-- Carte Factures En Attente -->
+                        <VBox styleClass="glass-card" spacing="8" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <padding>
+                                <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+                            </padding>
+                            <FontAwesomeIconView glyphName="CLOCK_ALT" size="28" fill="rgba(237,137,54,0.8)"/>
+                            <Label fx:id="facturesEnAttenteLabel" text="0" style="-fx-font-size: 24px; -fx-font-weight: 900; -fx-text-fill: #2d3748;"/>
+                            <Label text="Factures En Attente" style="-fx-font-size: 12px; -fx-font-weight: 600; -fx-text-fill: rgba(237,137,54,0.8);"/>
+                        </VBox>
+
+                        <!-- Espaces vides pour équilibrer -->
+                        <VBox HBox.hgrow="ALWAYS"/>
+                        <VBox HBox.hgrow="ALWAYS"/>
+                        <VBox HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                </VBox>
+
+                <!-- Section Graphique moderne -->
+                <VBox spacing="20" styleClass="glass-card">
+                    <padding>
+                        <Insets top="25.0" right="25.0" bottom="25.0" left="25.0"/>
+                    </padding>
+                    
+                    <HBox alignment="CENTER_LEFT" spacing="12">
+                        <FontAwesomeIconView glyphName="PIE_CHART" size="28" fill="rgba(102,126,234,0.8)"/>
+                        <Label text="Répartition des Revenus par Service" style="-fx-font-size: 22px; -fx-font-weight: 800; -fx-text-fill: #2d3748;">
+                            <font>
+                                <Font name="System Bold" size="22"/>
+                            </font>
+                        </Label>
+                    </HBox>
+
+                    <PieChart fx:id="repartitionChart" prefHeight="450" legendVisible="true" legendSide="RIGHT" 
+                              style="-fx-background-color: transparent;"/>
+                </VBox>
+
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>

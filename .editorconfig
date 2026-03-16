@@ -1,0 +1,37 @@
+# EditorConfig is awesome: https://EditorConfig.org
+
+# top-most EditorConfig file
+root = true
+
+# All files
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Java files
+[*.java]
+indent_style = space
+indent_size = 4
+
+# CSS files (JavaFX specific)
+[*.css]
+indent_style = space
+indent_size = 4
+# Ignore vendor prefix warnings for JavaFX CSS
+css.lint.vendorPrefix = ignore
+
+# XML files
+[*.{xml,fxml}]
+indent_style = space
+indent_size = 2
+
+# Markdown files
+[*.md]
+trim_trailing_whitespace = false
+
+# PlantUML files
+[*.puml]
+indent_style = space
+indent_size = 2

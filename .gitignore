@@ -1,0 +1,79 @@
+# ============================================================
+#  FACTURIX — .gitignore
+# ============================================================
+
+# ── Maven ────────────────────────────────────────────────────
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ── Java ─────────────────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# ── IDEs ─────────────────────────────────────────────────────
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ── OS ───────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ── Application data ─────────────────────────────────────────
+# Base de données SQLite locale
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichier de configuration utilisateur (contient identifiants)
+*.properties
+!src/main/resources/**/*.properties
+
+# Logs
+*.log
+logs/
+
+# Exports PDF générés
+exports/
+*.pdf
+
+# ── Sécurité ─────────────────────────────────────────────────
+# Ne jamais committer de secrets ou identifiants
+secrets.properties
+credentials.properties
